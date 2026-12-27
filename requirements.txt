@@ -1,0 +1,7 @@
+# J1K-ATD-008 requirements
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.
+flask>=2.3.0
+flask-wtf>=1.2.0
+werkzeug>=2.3.0
+cryptography>=42.0.0
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.
